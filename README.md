@@ -1,3 +1,19 @@
+> **Archived — superseded by [`mkucharz/product-specs-blueprint`](https://github.com/mkucharz/product-specs-blueprint).**
+>
+> That repository carries every pack this one carried, together with the ones it
+> never had, as one installable bundle (`memory-coding` 1.0.0): `product-specs`,
+> `dev-patterns`, `ui-patterns`, `app-flows`, `tutorials` and `product-wiki`.
+> Install it instead:
+>
+> ```bash
+> memory blueprints install https://github.com/mkucharz/product-specs-blueprint --upgrade
+> ```
+>
+> Three repositories holding overlapping copies of the same packs is the drift
+> the bundle exists to remove. What is below is frozen at its last version here
+> and is no longer updated; the history stays readable, and nothing in this
+> repository should be edited.
+
 # coding-blueprint
 
 A general coding blueprint for [Emergent Memory](https://emergent.company).
